@@ -39,8 +39,8 @@ Essential utility plugin for Hytale servers. Teleportation, homes, warps, and me
 
 ## Documentation
 
-- [Commands Reference](commands.md)
-- [Permissions Guide](permissions.md)
+- [Commands Reference](https://github.com/MeherBenSalem/HyCommandsWiki/wiki/Commands)
+- [Permissions Guide](https://github.com/MeherBenSalem/HyCommandsWiki/wiki/Permissions)
 
 ---
 
