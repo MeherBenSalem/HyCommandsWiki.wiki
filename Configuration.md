@@ -251,3 +251,18 @@ Customizable messages with `&` color codes. Placeholders: `{time}`, `{player}`.
 | `&d` | Pink |
 | `&e` | Yellow |
 | `&f` | White |
+
+---
+
+## Formatting Codes
+
+| Code | Effect |
+| :--- | :--- |
+| `&l` | **Bold** |
+| `&o` | *Italic* |
+| `&r` | Reset (back to white, no formatting) |
+
+**Example:** `"&6&lWelcome! &rEnjoy your stay."` → **bold gold "Welcome!"** then normal "Enjoy your stay."
+
+**Note:** `&n` (underline) and `&m` (strikethrough) are parsed but not rendered as Hytale doesn't support them.
+
