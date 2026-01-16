@@ -48,6 +48,25 @@ Server-wide warp points.
 
 ---
 
+## Teleport Requests
+
+| Command | Description | Permission |
+| :--- | :--- | :--- |
+| `/tpa <player>` | Request to teleport to a player | `hycommands.tpa` |
+| `/tpahere <player>` | Request a player to teleport to you | `hycommands.tpahere` |
+| `/tpaccept` | Accept a teleport request | `hycommands.tpaccept` |
+| `/tpdeny` | Deny a teleport request | `hycommands.tpdeny` |
+
+---
+
+## Admin Commands
+
+| Command | Description | Permission |
+| :--- | :--- | :--- |
+| `/hycommands reload` | Reload configuration from disk | `hycommands.admin.reload` |
+
+---
+
 ## Configuration
 
 All settings are in `mods/HyCommands/hycommands.json`:
