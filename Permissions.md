@@ -10,28 +10,16 @@ HyCommands uses a simple, straightforward permission system.
 | `hycommands.home.set` | Set homes (`/sethome`) |
 | `hycommands.home.delete` | Delete homes (`/delhome`) |
 | `hycommands.home.list` | List homes (`/homes`) |
+| `hycommands.home.limit.<number>` | Limit number of homes (e.g. `hycommands.home.limit.5`) |
+| `hycommands.home.limit.unlimited` | Unlimited homes |
+| `hycommands.home.unlimited` | Unlimited homes (alias) |
 
-### Home Limits
+### Admin Home Commands
 
-Control how many homes a player can set. If multiple limit permissions are granted, the **highest** is used.
-
-| Permission | Limit |
+| Permission | Description |
 | :--- | :--- |
-| `hycommands.home.limit.1` | 1 home |
-| `hycommands.home.limit.2` | 2 homes |
-| `hycommands.home.limit.3` | 3 homes |
-| `hycommands.home.limit.5` | 5 homes |
-| `hycommands.home.limit.10` | 10 homes |
-| `hycommands.home.limit.15` | 15 homes |
-| `hycommands.home.limit.20` | 20 homes |
-| `hycommands.home.limit.25` | 25 homes |
-| `hycommands.home.limit.30` | 30 homes |
-| `hycommands.home.limit.50` | 50 homes |
-| `hycommands.home.limit.100` | 100 homes |
-| `hycommands.home.limit.unlimited` | Unlimited |
-| `hycommands.home.unlimited` | Unlimited (alternative) |
-
-**Note:** If no limit permission is set, the config default is used.
+| `hycommands.admin.home` | Teleport to other players' homes (`/adminhome`) |
+| `hycommands.admin.homes` | List other players' homes (`/adminhomes`) |
 
 ---
 
@@ -44,14 +32,35 @@ Control how many homes a player can set. If multiple limit permissions are grant
 | `hycommands.warp.bypass` | Bypass per-warp restrictions |
 | `hycommands.warp.create` | Create warps (`/setwarp`) |
 | `hycommands.warp.delete` | Delete warps (`/delwarp`) |
+| `hycommands.warps` | List available warps (`/warps`) |
 
-### Per-Warp Access
+---
 
-Players need **both**:
-1. `hycommands.warp.use` (base permission)
-2. `hycommands.warp.use.<warpname>` (specific warp)
+## Teleport Requests
 
-Or they can have `hycommands.warp.bypass` to access all warps.
+| Permission | Description |
+| :--- | :--- |
+| `hycommands.tpa` | Request teleport (`/tpa`) |
+| `hycommands.tpahere` | Request player to teleport to you (`/tpahere`) |
+| `hycommands.tpaccept` | Accept requests (`/tpaccept`) |
+| `hycommands.tpdeny` | Deny requests (`/tpdeny`) |
+
+---
+
+## Random Teleport (RTP)
+
+| Permission | Description |
+| :--- | :--- |
+| `hycommands.rtp` | Teleport to a random location (`/rtp`) |
+
+---
+
+## Spawn System
+
+| Permission | Description |
+| :--- | :--- |
+| `hycommands.spawn.use` | Teleport to spawn (`/spawn`) |
+| `hycommands.setspawn` | Set the spawn location (`/setspawn`) |
 
 ---
 
@@ -59,17 +68,18 @@ Or they can have `hycommands.warp.bypass` to access all warps.
 
 | Permission | Description |
 | :--- | :--- |
-| `hycommands.spawn.use` | Use `/spawn` |
-| `hycommands.back.use` | Use `/back` |
-| `hycommands.broadcast` | Use `/broadcast` |
-| `hycommands.msg` | Use `/msg`, `/tell`, `/whisper` |
+| `hycommands.back.use` | Return to previous location (`/back`) |
+| `hycommands.broadcast` | Broadcast messages (`/broadcast`) |
+| `hycommands.msg` | Send private messages (`/msg`, `/tell`, `/whisper`) |
+| `hycommands.sleeppercent` | Check sleep status (`/sleeppercent`) |
 
 ---
 
-## Wildcards
+## Admin
 
 | Permission | Description |
 | :--- | :--- |
+| `hycommands.admin.reload` | Reload configuration (`/hycommands reload`) |
 | `*` | Full server operator access |
 
 ---
@@ -86,26 +96,28 @@ Or they can have `hycommands.warp.bypass` to access all warps.
       "hycommands.home.limit.2",
       "hycommands.warp.use",
       "hycommands.warp.use.spawn",
+      "hycommands.warps",
       "hycommands.spawn.use",
-      "hycommands.msg"
+      "hycommands.msg",
+      "hycommands.tpa",
+      "hycommands.tpaccept",
+      "hycommands.tpdeny"
     ],
     "VIP": [
-      "hycommands.home.use",
-      "hycommands.home.set",
-      "hycommands.home.delete",
-      "hycommands.home.list",
       "hycommands.home.limit.10",
-      "hycommands.warp.use",
       "hycommands.warp.bypass",
-      "hycommands.spawn.use",
       "hycommands.back.use",
-      "hycommands.msg"
+      "hycommands.rtp"
     ],
     "Admin": [
       "hycommands.home.limit.unlimited",
       "hycommands.warp.create",
       "hycommands.warp.delete",
-      "hycommands.broadcast"
+      "hycommands.setspawn",
+      "hycommands.broadcast",
+      "hycommands.admin.reload",
+      "hycommands.admin.home",
+      "hycommands.admin.homes"
     ],
     "OP": ["*"]
   },
